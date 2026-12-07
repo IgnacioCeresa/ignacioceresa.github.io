@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Ignacio Ceresa Dussel</title>
+<meta name="claude:search" content="Personal academic website of a mathematician working in partial differential equations and fractional and anisotropic Sobolev spaces. A portrait sits above the name. Visitors read the research summary, browse publications with DOI links and Google Scholar, ResearchGate and ORCID profile links, education, teaching, talks and contact details. Clean white page set like a mathematics paper, with a drawing of nested anisotropic unit balls. An academic homepage or online CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, quiet, precise — a mathematician's homepage.
+   IDEA: the first page of a journal article: title block, abstract, numbered references.
+   PICTURE: nested anisotropic unit balls {|x|^p + |y|^q < r}, the thesis subject drawn.
+   COLOUR and TYPE: white paper, near-black ink, one deep cobalt accent; STIX Two Text (TeX-like) + IBM Plex Sans for labels.
+   LAYOUT: title block with figure, sticky section links, single readable column of sections. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1218);--ink:light-dark(#16181d,#e6e8ee);--mute:light-dark(#5b6170,#9aa1b2);--line:light-dark(#e3e5ea,#252a35);--acc:light-dark(#1d3fb8,#8aa6ff);--soft:light-dark(#f3f5fb,#161b26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "STIX Two Text",Georgia,serif;overflow-x:clip}
+a{color:var(--acc);text-decoration-thickness:1px;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
+.sans{font-family:"IBM Plex Sans",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,18px)}
+h2{font-size:32px;line-height:1.1;font-weight:600;margin:0 0 22px;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--line);background:var(--bg)}
+.top .wrap{display:flex;gap:6px 22px;align-items:center;flex-wrap:wrap;padding-block:14px}
+.top .me{font-weight:600;color:var(--ink);text-decoration:none;margin-inline-end:auto;font-size:15px}
+.top nav{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:14px}
+.top nav a{color:var(--mute);text-decoration:none;padding:6px 0}
+.top nav a:hover{color:var(--acc)}
+@media(min-width:900px){.top{position:sticky;top:0;z-index:5}}
+</style>
+<header class="top sans">
+  <div class="wrap">
+    <a class="me" href="#home">J. I. Ceresa Dussel</a>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#talks">Talks</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{padding:clamp(36px,6vw,80px) 0 clamp(28px,4vw,56px);border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.photo{display:block;width:132px;height:132px;border-radius:50%;object-fit:cover;margin:0 0 22px;border:3px solid var(--bg);box-shadow:0 0 0 1px var(--line)}
+.kicker{font-size:14px;color:var(--mute);margin:0 0 10px}
+.hero h1{font-size:clamp(36px,5.4vw,52px);line-height:1.05;font-weight:700;margin:0 0 14px;letter-spacing:-.01em;text-wrap:balance}
+.role{font-size:19px;margin:0 0 22px;color:var(--ink)}
+.role em{color:var(--mute)}
+.abstract{border-inline-start:2px solid var(--acc);padding-inline-start:18px;margin:0 0 26px}
+.abstract b{font-family:"IBM Plex Sans",sans-serif;font-size:13px;font-weight:600;color:var(--acc);display:block;margin-bottom:4px}
+.abstract p{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font:500 15px "IBM Plex Sans",sans-serif;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--bg)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#0f1218)}
+.btn:hover{border-color:var(--acc)}
+.fig{position:relative;aspect-ratio:1/1;max-width:440px;width:100%;justify-self:center;background:var(--soft);border-radius:10px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{font:13px/1.45 "IBM Plex Sans",sans-serif;color:var(--mute);margin:10px 0 0;text-align:center}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.fig{max-width:340px}}
+</style>
+<section class="hero" id="home">
+  <div class="wrap">
+    <div>
+      <img class="photo" src="photo.jpg" alt="Portrait of Juan Ignacio Ceresa Dussel" width="132" height="132">
+      <p class="kicker sans">Mathematician · Universidad Autónoma de Madrid &amp; Universidad de Buenos Aires</p>
+      <h1>Juan Ignacio Ceresa Dussel</h1>
+      <p class="role">Postdoctoral Researcher, Universidad Autónoma de Madrid <em>(until March 2027)</em><br>PhD in Mathematical Sciences <em>(UBA, 2025)</em></p>
+      <div class="abstract">
+        <b>Abstract</b>
+        <p>I work in the analysis of nonlinear and nonlocal partial differential equations. My research focuses on fractional and anisotropic Sobolev and Orlicz spaces, eigenvalue problems, Γ-convergence of energy functionals, and shape optimization for nonlocal operators.</p>
+      </div>
+      <div class="links">
+        <a class="btn p" href="#publications">Publications</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=vROktRkAAAAJ&amp;hl=en">Google Scholar</a>
+        <a class="btn" href="https://www.researchgate.net/profile/Ignacio-Ceresa-Dussel-2">ResearchGate</a>
+        <a class="btn" href="https://orcid.org/0000-0003-2774-5355">ORCID</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+    </div>
+    <div>
+      <div class="fig" id="balls" role="img" aria-label="Nested anisotropic unit balls of the form |x|^p + |y|^q less than r, drawn for several exponents"></div>
+      <p class="cap">Anisotropic unit balls {|x|<sup>p</sup> + |y|<sup>q</sup> &lt; r} for varying exponents</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:clamp(40px,6vw,72px) 0;border-bottom:1px solid var(--line)}
+.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.areas li{background:var(--soft);border-radius:8px;padding:18px 20px}
+.areas b{display:block;font-size:18px;line-height:1.3;margin-bottom:6px}
+.areas span{font-size:15px;color:var(--mute);line-height:1.5}
+.visit{margin:26px 0 0;font-size:16px}
+</style>
+<section class="sec" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <ul class="areas">
+      <li><b>Analysis of PDEs</b><span>Existence, estimates and qualitative properties for nonlinear elliptic problems and Hamiltonian systems.</span></li>
+      <li><b>Fractional &amp; anisotropic Sobolev spaces</b><span>Bourgain–Brezis–Mironescu formulas, variable exponents and peridynamics.</span></li>
+      <li><b>Shape optimization</b><span>Optimal domains for problems involving nonlocal and nonlinear operators.</span></li>
+      <li><b>Γ-convergence</b><span>Limits of energy functionals in fractional Orlicz spaces, beyond the Δ<sub>2</sub> condition.</span></li>
+    </ul>
+    <p class="visit"><b>Current position:</b> Postdoctoral Researcher, Universidad Autónoma de Madrid (UAM), Spain, until March 2027.<br><b>Research visit:</b> Instituto de Ciencias Matemáticas (ICMAT), Madrid, Spain, 2025 — research stay on nonlocal partial differential equations.</p>
+  </div>
+</section>
+
+<style>
+.refs{list-style:none;margin:0;padding:0;counter-reset:r}
+.refs li{counter-increment:r;display:grid;grid-template-columns:2.6em minmax(0,1fr);padding:14px 0;border-top:1px solid var(--line)}
+.refs li:first-child{border-top:0}
+.refs li::before{content:"[" counter(r) "]";color:var(--mute);font-variant-numeric:tabular-nums}
+.refs .t{font-weight:600}
+.refs .j{font-style:italic}
+.refs .d{font:14px "IBM Plex Sans",sans-serif;display:inline-block;margin-top:4px;overflow-wrap:anywhere}
+.refs .me{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+h3{font:600 14px "IBM Plex Sans",sans-serif;color:var(--mute);margin:34px 0 6px}
+h3:first-of-type{margin-top:0}
+.pre{counter-reset:r 5}
+</style>
+<section class="sec" id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <h3>Journal articles</h3>
+    <ol class="refs" id="pubs"></ol>
+    <h3>Preprints and submitted articles</h3>
+    <ol class="refs pre" id="preprints"></ol>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 20px;padding:14px 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:0}
+.tl .yr{font:500 15px "IBM Plex Sans",sans-serif;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums;padding-top:2px}
+.tl b{font-weight:600}
+.tl .s{color:var(--mute);font-size:15px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.tl li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="education">
+  <div class="wrap two">
+    <div>
+      <h2>Education</h2>
+      <ul class="tl">
+        <li><span class="yr">2021–2025</span><div><b>PhD in Mathematical Sciences</b><br>Universidad de Buenos Aires, FCEN<br><span class="s">Thesis: <i>Anisotropic operators</i>. Advisor: Julián Fernández Bonder</span></div></li>
+        <li><span class="yr">2020</span><div><b>Bachelor’s Degree in Mathematics</b><br>Universidad Nacional de Cuyo, FCEN<br><span class="s">Thesis: <i>Computed Tomography: Analysis and Implementation</i>. Advisor: Juan Pablo Agnelli</span></div></li>
+        <li><span class="yr">2020</span><div><b>Diploma in Data Intelligence in Organizational Management</b><br>Universidad Nacional de Cuyo, Facultad de Economía</div></li>
+      </ul>
+    </div>
+    <div id="teaching">
+      <h2>Teaching</h2>
+      <ul class="tl">
+        <li><span class="yr">2023–present</span><div><b>Head Teaching Assistant</b> <span class="s">(Jefe de Trabajos Prácticos)</span><br>Department of Mathematics, Universidad de Buenos Aires</div></li>
+        <li><span class="yr">2022–2023</span><div><b>Teaching Assistant</b> <span class="s">(Ayudante de Primera)</span><br>Department of Mathematics, Universidad de Buenos Aires</div></li>
+        <li><span class="yr">2023</span><div><b>Guest Lecturer</b><br>Workshop on Differential Equations, Universidad Nacional de Cuyo</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.tag{font:500 12.5px "IBM Plex Sans",sans-serif;padding:2px 9px;border-radius:99px;background:var(--soft);color:var(--acc);white-space:nowrap;margin-inline-start:6px}
+</style>
+<section class="sec" id="talks">
+  <div class="wrap">
+    <h2>Talks and conferences</h2>
+    <ul class="tl" id="talklist"></ul>
+  </div>
+</section>
+
+<style>
+.contact{padding:clamp(40px,6vw,72px) 0 40px}
+.contact .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 40px}
+.contact dt{font:600 13px "IBM Plex Sans",sans-serif;color:var(--mute);margin-bottom:2px}
+.contact dd{margin:0 0 6px;overflow-wrap:anywhere}
+.foot{font:13px "IBM Plex Sans",sans-serif;color:var(--mute);margin-top:40px;padding-top:18px;border-top:1px solid var(--line)}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <dl class="grid">
+      <div><dt>Email</dt><dd><a href="mailto:iceresad@dm.uba.ar">iceresad@dm.uba.ar</a></dd></div>
+      <div><dt>Google Scholar</dt><dd><a href="https://scholar.google.com/citations?user=vROktRkAAAAJ&amp;hl=en">Scholar profile</a></dd></div>
+      <div><dt>ResearchGate</dt><dd><a href="https://www.researchgate.net/profile/Ignacio-Ceresa-Dussel-2">ResearchGate profile</a></dd></div>
+      <div><dt>ORCID</dt><dd><a href="https://orcid.org/0000-0003-2774-5355">0000-0003-2774-5355</a></dd></div>
+      <div><dt>Affiliation</dt><dd>Universidad Autónoma de Madrid, Spain<br>Department of Mathematics, FCEN, Universidad de Buenos Aires, Argentina</dd></div>
+      <div><dt>Languages</dt><dd>Spanish (native) · English (advanced, B2)</dd></div>
+    </dl>
+    <p class="foot">© 2026 Juan Ignacio Ceresa Dussel</p>
+  </div>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const mark=a=>esc(a).replace('Ceresa Dussel, I.','<span class="me">Ceresa Dussel, I.</span>');
+const pubs=[
+ {a:'Ceresa Dussel, I., Fernández Bonder, J., Saintier, N., Salort, A.',t:'Fractional Lane–Emden Hamiltonian systems.',j:'Journal of Mathematical Analysis and Applications',v:'526 (2025), Article 127332.',doi:'10.1016/j.jmaa.2025.127332'},
+ {a:'Ceresa Dussel, I.',t:'Shape optimization problems involving nonlocal and nonlinear operators.',j:'Journal of Elliptic and Parabolic Equations',v:'11(1), 199–221 (2025).',doi:'10.1007/s41808-025-00047-3'},
+ {a:'Ceresa Dussel, I., Fernández Bonder, J.',t:'Existence of eigenvalues for anisotropic and fractional anisotropic problems via Ljusternik–Schnirelmann theory.',j:'Topological Methods in Nonlinear Analysis',v:'64(2), 577–596 (2024).',doi:'10.12775/TMNA.2024.001'},
+ {a:'Coronel Montigel, M., Serrano, A., Basañez Muñoz, A., Ceresa Dussel, I., Alcántar, A.',t:'Abundance of the bottlenose dolphin (Tursiops truncatus) and proposal for a priority conservation area in the Southern Gulf of Mexico marine ecoregion.',j:'Aquatic Conservation: Marine and Freshwater Ecosystems',v:'33(1), 1–14 (2023).',doi:'10.1002/aqc.3974'},
+ {a:'Ceresa Dussel, I., Fernández Bonder, J.',t:'A Bourgain–Brezis–Mironescu formula for anisotropic fractional Sobolev spaces and applications to anisotropic fractional differential equations.',j:'Journal of Mathematical Analysis and Applications',v:'526, 126805 (2022).',doi:'10.1016/j.jmaa.2022.126805'}
+];
+const pre=[
+ {a:'Ceresa Dussel, I., Fernández Bonder, J., Salort, A.',t:'Γ-convergence of energy functionals in fractional Orlicz spaces beyond the Δ₂ condition.'},
+ {a:'Bahrouni, S., Ceresa Dussel, I., Fernández Bonder, J., Miyagaki, O.',t:'Peridynamics and anisotropic fractional Sobolev spaces with variable exponents.'},
+ {a:'Ceresa Dussel, I., Fernández Bonder, J., Silva, A.',t:'A priori estimates for solutions of g-Laplace type problems.'}
+];
+document.getElementById('pubs').innerHTML=pubs.map(p=>`<li><div>${mark(p.a)} <span class="t">${esc(p.t)}</span> <span class="j">${esc(p.j)}</span>, ${esc(p.v)}<br><a class="d" href="https://doi.org/${esc(p.doi)}">doi:${esc(p.doi)}</a></div></li>`).join('');
+document.getElementById('preprints').innerHTML=pre.map(p=>`<li><div>${mark(p.a)} <span class="t">${esc(p.t)}</span> <span class="j">Submitted for publication.</span></div></li>`).join('');
+const talks=[
+ ['2025','PDE Seminar ICMAT–UAM','Madrid, Spain','Speaker'],
+ ['2024','UMA Congress','Catamarca, Argentina','Speaker'],
+ ['2023','XV National Meeting of Analysts','Mar del Plata, Argentina','Poster'],
+ ['2023','Workshop on Nonlinear Differential Equations','Brasília, Brazil','Poster'],
+ ['2022','UT Austin–UBA–UNMdP Seminar','Mar del Plata, Argentina','Speaker'],
+ ['2022','UMA Congress','Neuquén, Argentina','Presenter'],
+ ['2019','SUMA 2019','Mendoza, Argentina','Organizer']
+];
+document.getElementById('talklist').innerHTML=talks.map(([y,n,p,r])=>`<li><span class="yr">${esc(y)}</span><div><b>${esc(n)}</b><span class="tag">${esc(r)}</span><br><span class="s">${esc(p)}</span></div></li>`).join('');
+
+const box=document.getElementById('balls');
+const shapes=[[1.15,3.2,.92],[1.5,2.4,.78],[2,2,.64],[2.6,1.4,.5],[4,1.15,.36],[1.3,1.3,.22]];
+const path=(p,q,r,C,S)=>{let d='';for(let k=0;k<=240;k++){const t=k/240*2*Math.PI,c=Math.cos(t),s=Math.sin(t);const x=Math.sign(c)*Math.abs(c)**(2/p)*r,y=Math.sign(s)*Math.abs(s)**(2/q)*r;d+=(k?'L':'M')+(C+x*S).toFixed(1)+' '+(C-y*S).toFixed(1)}return d+'Z'};
+const draw=()=>{const W=box.clientWidth||400,C=W/2,S=W*.44;
+ box.innerHTML=`<svg viewBox="0 0 ${W} ${W}" aria-hidden="true">
+ <line x1="${W*.04}" y1="${C}" x2="${W*.96}" y2="${C}" stroke="var(--line)" stroke-width="1"/>
+ <line x1="${C}" y1="${W*.04}" x2="${C}" y2="${W*.96}" stroke="var(--line)" stroke-width="1"/>
+ ${shapes.map(([p,q,r],i)=>`<path d="${path(p,q,r,C,S)}" fill="var(--acc)" fill-opacity="${(.05+i*.025).toFixed(3)}" stroke="var(--acc)" stroke-opacity="${(.35+i*.1).toFixed(2)}" stroke-width="${i==2?1.8:1.1}"/>`).join('')}
+ <circle cx="${C}" cy="${C}" r="2.5" fill="var(--ink)"/>
+ </svg>`};
+const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>
+</body>
+</html>
