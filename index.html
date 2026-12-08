@@ -78,10 +78,10 @@ h2{font-size:32px;line-height:1.1;font-weight:600;margin:0 0 22px;text-wrap:bala
       <img class="photo" src="photo.jpg" alt="Portrait of Juan Ignacio Ceresa Dussel" width="132" height="132">
       <p class="kicker sans">Mathematician · Universidad Autónoma de Madrid &amp; Universidad de Buenos Aires</p>
       <h1>Juan Ignacio Ceresa Dussel</h1>
-      <p class="role">Postdoctoral Researcher, Universidad Autónoma de Madrid <em>(until March 2027)</em><br>PhD in Mathematical Sciences <em>(UBA, 2025)</em></p>
+      <p class="role">Postdoctoral Researcher, Universidad Autónoma de Madrid <em>(until March 2027)</em><br>PhD in Mathematical Sciences <em>(UBA, 2025)</em>, under the supervision of Julián Fernández Bonder</p>
       <div class="abstract">
         <b>Abstract</b>
-        <p>I work in the analysis of nonlinear and nonlocal partial differential equations. My research focuses on fractional and anisotropic Sobolev and Orlicz spaces, eigenvalue problems, Γ-convergence of energy functionals, and shape optimization for nonlocal operators.</p>
+        <p>I work in the analysis of nonlinear and nonlocal differential equations. My research covers fractional, anisotropic and Orlicz–Sobolev spaces, eigenvalue problems and Γ-convergence, as well as ODEs and optimal control theory, with applications to epidemic models.</p>
       </div>
       <div class="links">
         <a class="btn p" href="#publications">Publications</a>
@@ -104,7 +104,6 @@ h2{font-size:32px;line-height:1.1;font-weight:600;margin:0 0 22px;text-wrap:bala
 .areas li{background:var(--soft);border-radius:8px;padding:18px 20px}
 .areas b{display:block;font-size:18px;line-height:1.3;margin-bottom:6px}
 .areas span{font-size:15px;color:var(--mute);line-height:1.5}
-.visit{margin:26px 0 0;font-size:16px}
 </style>
 <section class="sec" id="research">
   <div class="wrap">
@@ -112,10 +111,9 @@ h2{font-size:32px;line-height:1.1;font-weight:600;margin:0 0 22px;text-wrap:bala
     <ul class="areas">
       <li><b>Analysis of PDEs</b><span>Existence, estimates and qualitative properties for nonlinear elliptic problems and Hamiltonian systems.</span></li>
       <li><b>Fractional &amp; anisotropic Sobolev spaces</b><span>Bourgain–Brezis–Mironescu formulas, variable exponents and peridynamics.</span></li>
-      <li><b>Shape optimization</b><span>Optimal domains for problems involving nonlocal and nonlinear operators.</span></li>
+      <li><b>ODEs &amp; optimal control</b><span>Optimal control strategies for epidemic and population dynamics, such as SIR-SI and Lotka–Volterra models.</span></li>
       <li><b>Γ-convergence</b><span>Limits of energy functionals in fractional Orlicz spaces, beyond the Δ<sub>2</sub> condition.</span></li>
     </ul>
-    <p class="visit"><b>Current position:</b> Postdoctoral Researcher, Universidad Autónoma de Madrid (UAM), Spain, until March 2027.<br><b>Research visit:</b> Instituto de Ciencias Matemáticas (ICMAT), Madrid, Spain, 2025 — research stay on nonlocal partial differential equations.</p>
   </div>
 </section>
 
@@ -126,19 +124,21 @@ h2{font-size:32px;line-height:1.1;font-weight:600;margin:0 0 22px;text-wrap:bala
 .refs li::before{content:"[" counter(r) "]";color:var(--mute);font-variant-numeric:tabular-nums}
 .refs .t{font-weight:600}
 .refs .j{font-style:italic}
-.refs .d{font:14px "IBM Plex Sans",sans-serif;display:inline-block;margin-top:4px;overflow-wrap:anywhere}
+.refs .lk{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:4px;font:14px "IBM Plex Sans",sans-serif}
+.refs .lk a{overflow-wrap:anywhere}
 .refs .me{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
 h3{font:600 14px "IBM Plex Sans",sans-serif;color:var(--mute);margin:34px 0 6px}
 h3:first-of-type{margin-top:0}
-.pre{counter-reset:r 5}
 </style>
 <section class="sec" id="publications">
   <div class="wrap">
     <h2>Publications</h2>
     <h3>Journal articles</h3>
     <ol class="refs" id="pubs"></ol>
+    <h3>Accepted for publication</h3>
+    <ol class="refs" id="accepted"></ol>
     <h3>Preprints and submitted articles</h3>
-    <ol class="refs pre" id="preprints"></ol>
+    <ol class="refs" id="preprints"></ol>
   </div>
 </section>
 
@@ -210,20 +210,45 @@ h3:first-of-type{margin-top:0}
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mark=a=>esc(a).replace('Ceresa Dussel, I.','<span class="me">Ceresa Dussel, I.</span>');
+/* Journal articles, newest first. doi and ax (arXiv id) are optional. */
 const pubs=[
- {a:'Ceresa Dussel, I., Fernández Bonder, J., Saintier, N., Salort, A.',t:'Fractional Lane–Emden Hamiltonian systems.',j:'Journal of Mathematical Analysis and Applications',v:'526 (2025), Article 127332.',doi:'10.1016/j.jmaa.2025.127332'},
- {a:'Ceresa Dussel, I.',t:'Shape optimization problems involving nonlocal and nonlinear operators.',j:'Journal of Elliptic and Parabolic Equations',v:'11(1), 199–221 (2025).',doi:'10.1007/s41808-025-00047-3'},
- {a:'Ceresa Dussel, I., Fernández Bonder, J.',t:'Existence of eigenvalues for anisotropic and fractional anisotropic problems via Ljusternik–Schnirelmann theory.',j:'Topological Methods in Nonlinear Analysis',v:'64(2), 577–596 (2024).',doi:'10.12775/TMNA.2024.001'},
- {a:'Coronel Montigel, M., Serrano, A., Basañez Muñoz, A., Ceresa Dussel, I., Alcántar, A.',t:'Abundance of the bottlenose dolphin (Tursiops truncatus) and proposal for a priority conservation area in the Southern Gulf of Mexico marine ecoregion.',j:'Aquatic Conservation: Marine and Freshwater Ecosystems',v:'33(1), 1–14 (2023).',doi:'10.1002/aqc.3974'},
- {a:'Ceresa Dussel, I., Fernández Bonder, J.',t:'A Bourgain–Brezis–Mironescu formula for anisotropic fractional Sobolev spaces and applications to anisotropic fractional differential equations.',j:'Journal of Mathematical Analysis and Applications',v:'526, 126805 (2022).',doi:'10.1016/j.jmaa.2022.126805'}
+ {a:'Ceresa Dussel, I., Fernández Bonder, J., Silva, A.',t:'A priori estimates for solutions of g-Laplace type problems.',j:'Revista de la Real Academia de Ciencias Exactas, Físicas y Naturales. Serie A. Matemáticas (RACSAM)',v:'120(4), Article 97 (2026).',doi:'10.1007/s13398-026-01895-5',ax:'2305.06874'},
+ {a:'Ceresa Dussel, I., Fernández Bonder, J., Saintier, N., Salort, A.',t:'Fractional Lane–Emden Hamiltonian systems.',j:'Journal of Mathematical Analysis and Applications',v:'552(1), Article 129813 (2025).',doi:'10.1016/j.jmaa.2025.129813',ax:'2501.11523'},
+ {a:'Ceresa Dussel, I.',t:'Shape optimization problems involving nonlocal and nonlinear operators.',j:'Journal of Elliptic and Parabolic Equations',v:'11(1), 199–221 (2025).',doi:'10.1007/s41808-025-00315-w',ax:'2406.08579'},
+ {a:'Ceresa Dussel, I., Fernández Bonder, J.',t:'Existence of eigenvalues for anisotropic and fractional anisotropic problems via Ljusternik–Schnirelmann theory.',j:'Topological Methods in Nonlinear Analysis',v:'64(2), 577–596 (2024).',doi:'10.12775/TMNA.2024.001',ax:'2309.14301'},
+ {a:'Coronel Montigel, M., Serrano, A., Basañez Muñoz, A., Ceresa Dussel, I., Alcántar, A.',t:'Abundance of the bottlenose dolphin (Tursiops truncatus) and proposal for a priority conservation area in the Southern Gulf of Mexico marine ecoregion.',j:'Aquatic Conservation: Marine and Freshwater Ecosystems',v:'33(8), 853–866 (2023).',doi:'10.1002/aqc.3974'},
+ {a:'Ceresa Dussel, I., Fernández Bonder, J.',t:'A Bourgain–Brezis–Mironescu formula for anisotropic fractional Sobolev spaces and applications to anisotropic fractional differential equations.',j:'Journal of Mathematical Analysis and Applications',v:'519(2), Article 126805 (2023).',doi:'10.1016/j.jmaa.2022.126805',ax:'2206.11873'}
 ];
+/* Accepted, to appear. Add j:'Journal name' when known; once published, move the entry to pubs. */
+const acc=[
+ {a:'Balderrama, R., Ceresa Dussel, I., Sánchez de la Vega, C.',t:'Optimal control strategies for epidemic dynamics: integrating SIR-SI and Lotka–Volterra models.',ax:'2602.06178'},
+ {a:'Ceresa Dussel, I., Fernández Bonder, J., Salort, A.',t:'Γ-convergence of energy functionals in fractional Orlicz spaces beyond the Δ₂ condition.',ax:'2502.07568'}
+];
+/* Preprints, newest first. */
 const pre=[
- {a:'Ceresa Dussel, I., Fernández Bonder, J., Salort, A.',t:'Γ-convergence of energy functionals in fractional Orlicz spaces beyond the Δ₂ condition.'},
- {a:'Bahrouni, S., Ceresa Dussel, I., Fernández Bonder, J., Miyagaki, O.',t:'Peridynamics and anisotropic fractional Sobolev spaces with variable exponents.'},
- {a:'Ceresa Dussel, I., Fernández Bonder, J., Silva, A.',t:'A priori estimates for solutions of g-Laplace type problems.'}
+ {a:'Ceresa Dussel, I., Medina, M., Pistoia, A.',t:'Weakly competing bubbles for a critical elliptic system in higher dimensions.',y:2026,ax:'2611.27737'},
+ {a:'Ceresa Dussel, I., Fernández Bonder, J., Ochoa, P.',t:'An eigenvalue problem for a generalized polyharmonic operator in Orlicz–Sobolev spaces without the Δ₂-condition.',y:2026,ax:'2602.10077'},
+ {a:'Bahrouni, S., Fernández Bonder, J., Ceresa Dussel, I., Miyagaki, O.',t:'Peridynamics and anisotropic fractional Sobolev spaces with variable exponents.',y:2024,ax:'2408.09170'}
 ];
-document.getElementById('pubs').innerHTML=pubs.map(p=>`<li><div>${mark(p.a)} <span class="t">${esc(p.t)}</span> <span class="j">${esc(p.j)}</span>, ${esc(p.v)}<br><a class="d" href="https://doi.org/${esc(p.doi)}">doi:${esc(p.doi)}</a></div></li>`).join('');
-document.getElementById('preprints').innerHTML=pre.map(p=>`<li><div>${mark(p.a)} <span class="t">${esc(p.t)}</span> <span class="j">Submitted for publication.</span></div></li>`).join('');
+const links=p=>{const l=[];
+ if(p.doi)l.push(`<a href="https://doi.org/${esc(p.doi)}">doi:${esc(p.doi)}</a>`);
+ if(p.ax)l.push(`<a href="https://arxiv.org/abs/${esc(p.ax)}">arXiv:${esc(p.ax)}</a>`);
+ return l.length?`<span class="lk">${l.join('')}</span>`:''};
+const head=p=>`${mark(p.a)} <span class="t">${esc(p.t)}</span>`;
+const groups=[
+ ['pubs',pubs,p=>`${head(p)} <span class="j">${esc(p.j)}</span>, ${esc(p.v)}`],
+ ['accepted',acc,p=>p.j?`${head(p)} <span class="j">${esc(p.j)}</span>, to appear.`:`${head(p)} <span class="j">Accepted for publication.</span>`],
+ ['preprints',pre,p=>`${head(p)} <span class="j">Preprint</span>, ${esc(p.y)}.`]
+];
+/* Numbering runs on across groups; an empty group is hidden with its heading. */
+let n=0;
+for(const [id,list,fmt] of groups){
+ const el=document.getElementById(id);
+ el.style.counterReset='r '+n;
+ el.innerHTML=list.map(p=>`<li><div>${fmt(p)}${links(p)}</div></li>`).join('');
+ el.hidden=el.previousElementSibling.hidden=!list.length;
+ n+=list.length;
+}
 const talks=[
  ['2025','PDE Seminar ICMAT–UAM','Madrid, Spain','Speaker'],
  ['2024','UMA Congress','Catamarca, Argentina','Speaker'],
