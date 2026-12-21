@@ -212,6 +212,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const mark=a=>esc(a).replace('Ceresa Dussel, I.','<span class="me">Ceresa Dussel, I.</span>');
 /* Journal articles, newest first. doi and ax (arXiv id) are optional. */
 const pubs=[
+ {a:'Balderrama, R., Ceresa Dussel, I., Sánchez de la Vega, C.',t:'Optimal control strategies for epidemic dynamics: integrating SIR-SI and Lotka–Volterra models.',ax:'2602.06178'},
  {a:'Ceresa Dussel, I., Fernández Bonder, J., Silva, A.',t:'A priori estimates for solutions of g-Laplace type problems.',j:'Revista de la Real Academia de Ciencias Exactas, Físicas y Naturales. Serie A. Matemáticas (RACSAM)',v:'120(4), Article 97 (2026).',doi:'10.1007/s13398-026-01895-5',ax:'2305.06874'},
  {a:'Ceresa Dussel, I., Fernández Bonder, J., Saintier, N., Salort, A.',t:'Fractional Lane–Emden Hamiltonian systems.',j:'Journal of Mathematical Analysis and Applications',v:'552(1), Article 129813 (2025).',doi:'10.1016/j.jmaa.2025.129813',ax:'2501.11523'},
  {a:'Ceresa Dussel, I.',t:'Shape optimization problems involving nonlocal and nonlinear operators.',j:'Journal of Elliptic and Parabolic Equations',v:'11(1), 199–221 (2025).',doi:'10.1007/s41808-025-00315-w',ax:'2406.08579'},
@@ -221,7 +222,6 @@ const pubs=[
 ];
 /* Accepted, to appear. Add j:'Journal name' when known; once published, move the entry to pubs. */
 const acc=[
- {a:'Balderrama, R., Ceresa Dussel, I., Sánchez de la Vega, C.',t:'Optimal control strategies for epidemic dynamics: integrating SIR-SI and Lotka–Volterra models.',ax:'2602.06178'},
  {a:'Ceresa Dussel, I., Fernández Bonder, J., Salort, A.',t:'Γ-convergence of energy functionals in fractional Orlicz spaces beyond the Δ₂ condition.',ax:'2502.07568'}
 ];
 /* Preprints, newest first. */
